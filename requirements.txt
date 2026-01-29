@@ -1,0 +1,7 @@
+mediapipe
+numpy
+opencv-contrib-python
+pandas
+streamlit
+
+
